@@ -1,0 +1,50 @@
+{
+  "data": "2026-11-26",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Italiani morti Kuwait",
+      "titolo": "Il Fatto: due tecnici italiani morti in Kuwait dopo l'attacco di droni",
+      "testo": "Per il Fatto, Antonio Saccoccio (65) ed Emanuele Lo Russo (36), tecnici Rheinmetall, sono morti mentre lavoravano alle antenne del sistema Skyguard. Secondo la Difesa kuwaitiana, i droni iraniani puntavano un sito strategico. Il giornale riporta il cordoglio di Meloni, Tajani, Crosetto, Conte e von der Leyen.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/11/26/attacco-droni-kuwait-italiani-morti-notizie/8584619/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Italiani morti Kuwait",
+      "titolo": "Kuwait, morti due tecnici italiani di Rheinmetall in un attacco di droni",
+      "testo": "Antonio Saccoccio (65) ed Emanuele Lo Russo (36) sono morti quando droni hanno colpito una stazione di rilevamento della difesa aerea kuwaitiana. Per Tajani i droni erano iraniani. L'Italia protesterà presso l'ambasciata iraniana. Meloni ha espresso cordoglio. Tra i feriti un kuwaitiano e un pakistano.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/26/due-tecnici-italiani-della-rheinmetall-morti-in-un-attacco-in-kuwait_060489c8-4e35-4f04-9c6a-ade4a80acda4.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Italiani morti Kuwait",
+      "titolo": "Libero: droni iraniani sul Kuwait, uccisi due tecnici italiani",
+      "testo": "Per Libero, che cita l'ANSA, droni iraniani hanno attaccato il Kuwait e ucciso due tecnici italiani della Rheinmetall. Il giornale inquadra il fatto come minaccia iraniana e coinvolgimento dell'Italia. Tajani ha confermato i decessi. Meloni, al Consiglio europeo, ha espresso \"profondo cordoglio\".",
+      "fonti": [
+        {
+          "testata": "Libero",
+          "url": "https://www.liberoquotidiano.it/news/esteri/droni-iraniani-attaccano-il-kuwait-uccisi-due-tecnici-italiani-della-rheinmetall/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Tema comune a tutte e tre le slide: Kuwait. Caso De Gennaro scartato (suicidio, tema delicato). Il numero dei feriti diverge tra le fonti (Fatto: quattro; ANSA: un kuwaitiano e un pakistano), quindi non è indicato nelle slide di sinistra e destra. Repubblica non accessibile; Il Sole 24 Ore e Domani letti solo in home. Le slide di sinistra e destra si basano sui riassunti dei desk.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.4237435000000001,
+  "ms": 71324,
+  "scartate": []
+}

@@ -1,0 +1,50 @@
+{
+  "data": "2026-11-24",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Caso De Gennaro",
+      "titolo": "Domani: il silenzio del Colle sulla morte di De Gennaro",
+      "testo": "Per Domani il Quirinale non commenta la morte di Gianni De Gennaro, ex capo della Polizia. Mattarella, presidente del Csm, evita di esporsi. Il giornale scrive che la sua presenza o assenza ai funerali sarà letta come un messaggio sul caso.",
+      "fonti": [
+        {
+          "testata": "Domani",
+          "url": "https://www.editorialedomani.it/politica/italia/silenzi-dubbi-mattarella-quirinale-funerale-de-gennaro-suicidio-pfmfe4l3",
+          "verificata": false
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Caso De Gennaro",
+      "titolo": "De Gennaro, le opposizioni chiedono di fermare la relazione Antimafia",
+      "testo": "Dopo la morte dell'ex capo della Polizia, indagato a Caltanissetta sui presunti depistaggi su via D'Amelio, PD, M5S e AVS chiedono all'Antimafia di acquisire le sue lettere e fermare la relazione «Mafia e Appalti». Nordio: rispetto, nessuna ispezione sul merito.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/24/le-opposizioni-in-antimafia-acquisire-le-carte-di-de-gennaro-e-fermare-la-relazione_f547b6cf-2afa-4335-8e33-c8cb26ef8d53.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Caso De Gennaro",
+      "titolo": "Il Giornale: su De Gennaro due lettere e un secondo fascicolo a Firenze",
+      "testo": "Il Giornale riferisce che la Procura di Grosseto indaga sulla morte di Gianni De Gennaro e che in casa sarebbero state trovate due lettere. Firenze ha aperto un secondo fascicolo contro ignoti. Il giornale lo ricorda come un uomo che si proclamava innocente. Autopsia venerdì 27.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/cronaca-giudiziaria/de-gennaro-spuntano-i-video-dellarrivo-nella-villa-e-dello-sparo-di-prova/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Sostituisce i segnaposto precedenti. Tema comune a tutte e tre le aree: caso De Gennaro (tema delicato: omessi metodo e dettagli). Centro: ANSA, unica pagina aperta sul tema; Corriere, La Stampa e Rainews non erano raggiungibili. Sinistra: solo Domani aperto (il Fatto no). Destra: solo il Giornale aperto per questo tema. Altre notizie del giorno (Patriot a Kiev, Conte in Commissione Covid, manovra) non verificate su pagine di articolo aperte.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.42181820000000003,
+  "ms": 73405,
+  "scartate": []
+}

@@ -1,0 +1,73 @@
+{
+  "data": "2026-12-10",
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Condono edilizio",
+      "titolo": "Manovra, il governo ritira il condono per le aree a rischio",
+      "testo": "Il governo ha ritirato l'ipotesi di sanare gli abusi nelle aree a rischio idrogeologico. Resta il silenzio-assenso per le altre pratiche; l'emendamento è in difficoltà.\n\n*Sinistra:* Per il manifesto è un dietrofront: misura «troppo» persino per parte del centrodestra. Il Fatto Quotidiano parla di maggioranza «in panne» sull'emendamento.\n\n*Destra:* Salvini (Lega): è «questione di civiltà» rispondere a chi ha pagato e attende. Musumeci (FdI) nega dissensi: il silenzio-assenso non vale nelle zone a rischio.",
+      "notizia": "Il governo ha ritirato l'ipotesi di sanare gli abusi nelle aree a rischio idrogeologico. Resta il silenzio-assenso per le altre pratiche; l'emendamento è in difficoltà.",
+      "lettura_sinistra": "Per il manifesto è un dietrofront: misura «troppo» persino per parte del centrodestra. Il Fatto Quotidiano parla di maggioranza «in panne» sull'emendamento.",
+      "lettura_destra": "Salvini (Lega): è «questione di civiltà» rispondere a chi ha pagato e attende. Musumeci (FdI) nega dissensi: il silenzio-assenso non vale nelle zone a rischio.",
+      "fonti": [
+        {
+          "testata": "il manifesto",
+          "url": "https://ilmanifesto.it/condono-il-governo-fa-dietrofront-sulle-aree-a-rischio",
+          "verificata": true
+        },
+        {
+          "testata": "La Verità",
+          "url": "https://www.laverita.info/governo/condono-governo",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Euro digitale",
+      "titolo": "Euro digitale, intesa tra Parlamento europeo e Consiglio Ue",
+      "testo": "Nella notte tra il 9 e il 10 dicembre Parlamento europeo e Consiglio Ue hanno trovato l'accordo politico sull'euro digitale. Servizi base gratuiti, uso anche offline, tetto alla detenzione fissato dalla Bce, rifiuto del contante vietato salvo eccezioni. Servono i voti formali; pilota atteso nel 2027, obiettivo 2029.",
+      "notizia": "Nella notte tra il 9 e il 10 dicembre Parlamento europeo e Consiglio Ue hanno trovato l'accordo politico sull'euro digitale. Servizi base gratuiti, uso anche offline, tetto alla detenzione fissato dalla Bce, rifiuto del contante vietato salvo eccezioni. Servono i voti formali; pilota atteso nel 2027, obiettivo 2029.",
+      "lettura_sinistra": "",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "Il Sole 24 Ore",
+          "url": "https://www.ilsole24ore.com/art/ok-all-euro-digitale-accordo-parlamento-europeo-e-consiglio-ue-AJrHpThC",
+          "verificata": true
+        },
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Bilancio Ue",
+      "titolo": "Meloni alla Camera: il bilancio Ue 2028-2034 così non è accettabile",
+      "testo": "Il 10 dicembre, prima del Consiglio europeo del 17-18, Meloni ha detto alla Camera che la proposta di bilancio Ue 2028-2034 non è accettabile. Accordo lontano.\n\n*Sinistra:* Schlein (Pd): «distanza siderale» tra la premier e il paese reale. Conte (M5S) lega il bilancio al sì della maggioranza al riarmo.\n\n*Destra:* Per il Giornale la premier difende l'interesse nazionale: no al bilancio «irricevibile», alla condizionalità vincolante e alle quote Ets.",
+      "notizia": "Il 10 dicembre, prima del Consiglio europeo del 17-18, Meloni ha detto alla Camera che la proposta di bilancio Ue 2028-2034 non è accettabile. Accordo lontano.",
+      "lettura_sinistra": "Schlein (Pd): «distanza siderale» tra la premier e il paese reale. Conte (M5S) lega il bilancio al sì della maggioranza al riarmo.",
+      "lettura_destra": "Per il Giornale la premier difende l'interesse nazionale: no al bilancio «irricevibile», alla condizionalità vincolante e alle quote Ets.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/europa/meloni-boccia-il-bilancio-ue-da-2mila-miliardi-proposta-irricevibile-e-avverte-bruxelles-accordo-ancora-lontano/",
+          "verificata": true
+        },
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/politica-palazzo/live-post/2026/12/10/meloni-alla-camera-bilancio-europeo-non-e-ricevibile-per-noi-laccordo-e-lontano/8598035/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Repubblica non raggiungibile dai desk. Lettura di sinistra sul condono presa da manifesto e Fatto (titoli/pagina manifesto), non da esponenti. Bilancio Ue assegnato alla destra (4 testate contro 3). Alcune fonti (La Verità) citate dal desk senza apertura completa; verificare gli URL.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.8592457,
+  "ms": 129240,
+  "scartate": []
+}

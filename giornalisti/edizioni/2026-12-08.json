@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-08",
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Condono edilizio",
+      "titolo": "Condono edilizio, il Mit scrive l'emendamento alla manovra",
+      "testo": "Il Mit di Salvini scrive un emendamento alla manovra per sbloccare le pratiche di condono del 1985, 1994 e 2003. Testo da chiudere entro giovedì, incassi stimati oltre 8 miliardi.\n\n*Sinistra:* Il Fatto Quotidiano parla di maggioranza spaccata, con FdI che frena Salvini. Bonelli (Avs) denuncia un «liberi tutti» a danno del territorio.\n\n*Destra:* Per il Giornale si cerca una «soluzione condivisa». Milani (FdI): chiude circa 4 milioni di pratiche vecchie. La Lega parla di semplificazione.",
+      "notizia": "Il Mit di Salvini scrive un emendamento alla manovra per sbloccare le pratiche di condono del 1985, 1994 e 2003. Testo da chiudere entro giovedì, incassi stimati oltre 8 miliardi.",
+      "lettura_sinistra": "Il Fatto Quotidiano parla di maggioranza spaccata, con FdI che frena Salvini. Bonelli (Avs) denuncia un «liberi tutti» a danno del territorio.",
+      "lettura_destra": "Per il Giornale si cerca una «soluzione condivisa». Milani (FdI): chiude circa 4 milioni di pratiche vecchie. La Lega parla di semplificazione.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/08/condono-edilizio-musumeci-salvini-notizie/8596126/",
+          "verificata": true
+        },
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/interni/la-maggioranza-ora-pensa-a-un-emendamento-condiviso/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Borsa e banche",
+      "titolo": "Borse europee in rialzo, Milano sopra i 50.000 punti",
+      "testo": "L'8 dicembre le Borse europee salgono e Piazza Affari è tra le migliori. Il Ftse Mib apre a 50.118 punti (+0,71%), spinto da banche e petroliferi: UniCredit +1,58%, Mps +1,56%, Mediobanca +1,53%. Lo spread Btp-Bund scende a 98 punti base dai 100 della chiusura precedente. Restano i timori sul settore tecnologico.",
+      "notizia": "L'8 dicembre le Borse europee salgono e Piazza Affari è tra le migliori. Il Ftse Mib apre a 50.118 punti (+0,71%), spinto da banche e petroliferi: UniCredit +1,58%, Mps +1,56%, Mediobanca +1,53%. Lo spread Btp-Bund scende a 98 punti base dai 100 della chiusura precedente. Restano i timori sul settore tecnologico.",
+      "lettura_sinistra": "",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/borsa-milano-in-avvio-sale-dello-071-con-le-banche_40ef79d9-42da-46d5-bc4a-9d1cc4ac0429.html",
+          "verificata": true
+        },
+        {
+          "testata": "Il Sole 24 Ore",
+          "url": "https://www.ilsole24ore.com/art/borsa-prove-rimbalzo-l-europa-occhi-puntati-ancora-tech-AJIGWKfC",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "AfD in Sassonia-Anhalt",
+      "titolo": "Sassonia-Anhalt, Siegmund (AfD) eletto presidente del Land",
+      "testo": "Ulrich Siegmund (AfD) è stato eletto presidente della Sassonia-Anhalt l'8 dicembre al secondo voto, con 44 voti: cinque più dei seggi del partito. Prima volta per l'ultradestra.\n\n*Sinistra:* Per Domani è uno spartiacque storico: i cinque voti in più vengono verosimilmente dalla Cdu. Il Fatto parla di cordone sanitario incrinato.\n\n*Destra:* La Lega si congratula con Siegmund per l'elezione. Il Giornale la racconta come fatto storico, con il sospetto di franchi tiratori nei partiti tradizionali.",
+      "notizia": "Ulrich Siegmund (AfD) è stato eletto presidente della Sassonia-Anhalt l'8 dicembre al secondo voto, con 44 voti: cinque più dei seggi del partito. Prima volta per l'ultradestra.",
+      "lettura_sinistra": "Per Domani è uno spartiacque storico: i cinque voti in più vengono verosimilmente dalla Cdu. Il Fatto parla di cordone sanitario incrinato.",
+      "lettura_destra": "La Lega si congratula con Siegmund per l'elezione. Il Giornale la racconta come fatto storico, con il sospetto di franchi tiratori nei partiti tradizionali.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/politica-estera/afd-conquista-la-sassonia-siegmund-e-presidente-del-land-prima-volta-per-lestrema-destra-dal-dopoguerra/",
+          "verificata": true
+        },
+        {
+          "testata": "Domani",
+          "url": "https://www.editorialedomani.it/politica/europa/sassonia-anhalt-afd-primo-governatore-germania-weidel-aygcx15j",
+          "verificata": true
+        },
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/08/afd-sassonia-anhalt-siegmund-voto-notizie/8596029/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Versione corretta dopo la verifica del desk centro: nella bianca i dati della Borsa sono quelli letti sulle pagine (apertura ANSA delle 09:07 e spread dal Sole 24 Ore); tolta la frase sulla Fed perché la pagina del Sole è incoerente. Le notizie politiche sono state riassegnate: la patrimoniale di Giorgetti e Conte-Angelucci sono state scartate perché la sinistra non ha dato nessuna lettura. AfD (rossa): la sinistra è presente solo con commenti di testate, perché non ci sono dichiarazioni di Pd, M5S o AVS. Condono (verde): la lettura di sinistra viene dal Fatto, il solo articolo aperto.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 1.4055109,
+  "ms": 264971,
+  "scartate": []
+}

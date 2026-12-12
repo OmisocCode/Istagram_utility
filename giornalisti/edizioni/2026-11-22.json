@@ -1,0 +1,60 @@
+{
+  "data": "2026-11-22",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Morte De Gennaro",
+      "titolo": "Il Fatto: il «giallo» De Gennaro e l'inchiesta su via D'Amelio",
+      "testo": "Per il Fatto Quotidiano la morte dell'ex capo della Polizia resta un mistero da chiarire, legato all'inchiesta di Caltanissetta su via D'Amelio e sull'agenda rossa. Domani racconta una politica divisa tra cordoglio e attacchi alla procura. La Procura di Grosseto ha aperto un'indagine.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/11/22/morte-de-gennaro-suicidio-lettere-hard-disk-notizie/8580220/",
+          "verificata": true
+        },
+        {
+          "testata": "Domani",
+          "url": "https://www.editorialedomani.it/politica/italia/meloni-sgomenta-lira-di-tajani-e-salvini-la-politica-divisa-sulla-morte-di-de-gennaro-bdg3z53u",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "COP31 senza accordo",
+      "titolo": "COP31 ad Antalya chiude senza accordo: l'Ue boccia il testo",
+      "testo": "Alla COP31 di Antalya nessun accordo sul clima. Il testo finale della presidenza turca non è stato adottato: l'Ue ha votato contro, con Regno Unito, Norvegia e i Paesi meno sviluppati. Cina, India, Arabia Saudita e il gruppo africano lo accettano. L'Ue contesta l'assenza di un'uscita dai fossili.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/ansa2030/notizie/energia_energie/2026/11/22/alla-cop31-non-ce-laccordo-sul-clima.-lue-boccia-il-testo-finale_99eaed9c-073d-431f-8e97-9ceea7a67b6c.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Morte De Gennaro",
+      "titolo": "Il Tempo: rispetto per De Gennaro, ma l'inchiesta non si fermi",
+      "testo": "Per il Giornale la morte dell'ex capo della Polizia non è prova di colpa né di innocenza, ma la verità su stragi e depistaggi va accertata. Il Tempo difende il procuratore di Caltanissetta e chiede di non bloccare l'inchiesta su via D'Amelio.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/nazionale/luomo-di-ghiaccio-travolto-dai-misteri/",
+          "verificata": true
+        },
+        {
+          "testata": "Il Tempo",
+          "url": "https://www.iltempo.it/news/opinioni-e-commenti/rispetto-per-de-gennaro-ma-diciamo-no-a-chi-ha-fretta-di-bloccare-linchiesta-di-caltanissetta/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Sinistra e destra: stesso tema (De Gennaro), raccontato senza metodo né dettagli per la delicatezza del caso. Centro: COP31 (ANSA, unica fonte aperta; Corriere, Rainews e La Stampa non raggiungibili). La morte di De Gennaro è anche in apertura su ANSA, ma l'articolo non è stato aperto. La data della morte differisce tra le fonti (21 o 22 novembre), per questo è omessa. L'articolo di Domani citato non è confermato come pagina aperta: verificare l'URL prima di pubblicare.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.3830555000000001,
+  "ms": 68880,
+  "scartate": []
+}

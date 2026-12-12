@@ -1,0 +1,26 @@
+# segreti e configurazione locale
+.env
+telegram.env
+*.env
+!.env.example
+!telegram.env.example
+.claude/settings.local.json
+**/.claude/settings.local.json
+
+# dati generati dal server (ZIP dei post, cache, indici)
+server/data
+
+# dipendenze e build
+node_modules
+dist
+*.tsbuildinfo
+
+# materiale di lavoro e archivi
+output
+*.zip
+
+# sistema
+.DS_Store
+
+# registro interno degli agenti
+.claude/agents/ROSTER.md

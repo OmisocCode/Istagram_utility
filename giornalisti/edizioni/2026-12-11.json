@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-11",
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Campo largo e Kiev",
+      "titolo": "Conte dice no alle armi a Kiev, il centrosinistra discute di primarie",
+      "testo": "Il 10 dicembre alla Camera Conte (M5S) ha detto no alle armi a Kiev, solo aiuti umanitari. Sul programma comune le trattative sono ferme.\n\n*Sinistra:* Il Fatto Quotidiano parla di «strappo» nel campo largo. Bonelli (Avs): senza accordo sul programma le primarie non si fanno.\n\n*Destra:* Per La Verità le opposizioni sono un campo minato: cinque risoluzioni sull'Ucraina, programma unitario in ritardo e primarie senza novità.",
+      "notizia": "Il 10 dicembre alla Camera Conte (M5S) ha detto no alle armi a Kiev, solo aiuti umanitari. Sul programma comune le trattative sono ferme.",
+      "lettura_sinistra": "Il Fatto Quotidiano parla di «strappo» nel campo largo. Bonelli (Avs): senza accordo sul programma le primarie non si fanno.",
+      "lettura_destra": "Per La Verità le opposizioni sono un campo minato: cinque risoluzioni sull'Ucraina, programma unitario in ritardo e primarie senza novità.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
+          "verificata": true
+        },
+        {
+          "testata": "La Verità",
+          "url": "https://www.laverita.info/sinistra-a-pezzi/opposizione-spaccata-politica-estera",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Crollo del petrolio",
+      "titolo": "Petrolio in calo: il Brent scende sotto gli 85 dollari",
+      "testo": "L'11 dicembre il Brent ha perso il 5,13% scendendo sotto 85 dollari al barile, il livello più basso da agosto. Il Wti cede il 5,12% (77,7 dollari), il gas europeo il 3% (75,75 euro/MWh). Per gli analisti citati da ANSA pesano avversione al rischio e offerta abbondante. Milano limita le perdite a circa -1,5%, spread a circa 101 punti.",
+      "notizia": "L'11 dicembre il Brent ha perso il 5,13% scendendo sotto 85 dollari al barile, il livello più basso da agosto. Il Wti cede il 5,12% (77,7 dollari), il gas europeo il 3% (75,75 euro/MWh). Per gli analisti citati da ANSA pesano avversione al rischio e offerta abbondante. Milano limita le perdite a circa -1,5%, spread a circa 101 punti.",
+      "lettura_sinistra": "",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/non-si-arresta-il-tonfo-del-petrolio-il-brent-scivola-sotto-85-dollari_92de1fa4-439d-499e-b8e7-58bfd1f32a4f.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Governo Eisenkot",
+      "titolo": "Israele, la Knesset vota la fiducia al governo Eisenkot",
+      "testo": "La Knesset ha dato la fiducia al governo guidato da Gadi Eisenkot con 58 voti a favore e 50 contrari. Netanyahu passa all'opposizione. Trump ha invitato Eisenkot alla Casa Bianca.\n\n*Sinistra:* Il manifesto descrive un governo debole e contraddittorio. Per Il Fatto Quotidiano è fragile, con sostegno esterno di Ra'am e Netanyahu pronto a farlo cadere.\n\n*Destra:* Il Giornale parla di fine dell'era Netanyahu e nota la fragilità di un governo senza 61 seggi propri. Il Tempo: si chiude l'era Bibi, «per il momento».",
+      "notizia": "La Knesset ha dato la fiducia al governo guidato da Gadi Eisenkot con 58 voti a favore e 50 contrari. Netanyahu passa all'opposizione. Trump ha invitato Eisenkot alla Casa Bianca.",
+      "lettura_sinistra": "Il manifesto descrive un governo debole e contraddittorio. Per Il Fatto Quotidiano è fragile, con sostegno esterno di Ra'am e Netanyahu pronto a farlo cadere.",
+      "lettura_destra": "Il Giornale parla di fine dell'era Netanyahu e nota la fragilità di un governo senza 61 seggi propri. Il Tempo: si chiude l'era Bibi, «per il momento».",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/politica-estera/israele-finisce-lera-netanyahu-eisenkot-conquista-il-governo-con-lappoggio-dei-partiti-arabi-e-trump-lo-invita-negli-usa/",
+          "verificata": true
+        },
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Le letture di Kiev (destra) e Israele (sinistra) vengono solo da testate, senza dichiarazioni di esponenti. Repubblica, Corriere, La Stampa e Rainews non erano raggiungibili. La lettura di Il Tempo sulla slide rossa viene dal titolo in home, non da un articolo aperto. Il desk destra non ha trovato dichiarazioni di Meloni, FdI, Lega o FI sul tema Kiev. Il testo del desk sinistra su Kiev cita l'art. 11, che ho omesso perché non verificato da una seconda fonte.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.7545665999999995,
+  "ms": 142976,
+  "scartate": []
+}

@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-09",
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "AfD Sassonia-Anhalt",
+      "titolo": "Sassonia-Anhalt, eletto il primo governatore AfD in Germania",
+      "testo": "L'8 dicembre Ulrich Siegmund (AfD) è stato eletto ministro-presidente della Sassonia-Anhalt con 44 voti su 42 necessari: primo land tedesco guidato dall'AfD.\n\n*Sinistra:* Per il manifesto è un tabù infranto: i «neonazisti» conquistano un land. Domani scrive che il governo Merz «trema» e temporeggia sul bando dell'AfD.\n\n*Destra:* Per Minzolini (il Giornale) il voto degli elettori va rispettato: opporsi all'elezione di Siegmund alimenta il vittimismo dei populismi.",
+      "notizia": "L'8 dicembre Ulrich Siegmund (AfD) è stato eletto ministro-presidente della Sassonia-Anhalt con 44 voti su 42 necessari: primo land tedesco guidato dall'AfD.",
+      "lettura_sinistra": "Per il manifesto è un tabù infranto: i «neonazisti» conquistano un land. Domani scrive che il governo Merz «trema» e temporeggia sul bando dell'AfD.",
+      "lettura_destra": "Per Minzolini (il Giornale) il voto degli elettori va rispettato: opporsi all'elezione di Siegmund alimenta il vittimismo dei populismi.",
+      "fonti": [
+        {
+          "testata": "Il Tempo",
+          "url": "https://www.iltempo.it/news/esteri/afd-ce-lha-fatta-siegmund-eletto-governatore-in-sassonia-anhalt/",
+          "verificata": true
+        },
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/politica-estera/lasciatelo-governare/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Spread e Borsa",
+      "titolo": "Spread Btp-Bund stabile a 99 punti, Piazza Affari chiude in rialzo",
+      "testo": "Il 9 dicembre lo spread tra Btp e Bund ha chiuso stabile a 99 punti base, con il rendimento del decennale italiano al 4,16%. Piazza Affari ha chiuso in rialzo dell'1,38% e le Borse europee sono risultate positive in attesa della decisione della Fed.",
+      "notizia": "Il 9 dicembre lo spread tra Btp e Bund ha chiuso stabile a 99 punti base, con il rendimento del decennale italiano al 4,16%. Piazza Affari ha chiuso in rialzo dell'1,38% e le Borse europee sono risultate positive in attesa della decisione della Fed.",
+      "lettura_sinistra": "",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/lo-spread-tra-btp-e-bund-chiude-stabile-a-99-punti-base_747bd990-8be5-44a5-bd16-d2069d20ce85.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Campo largo e Ucraina",
+      "titolo": "Centrosinistra diviso sugli aiuti all'Ucraina",
+      "testo": "Il centrosinistra è diviso sugli aiuti a Kiev: M5s e Avs vorrebbero solo aiuti umanitari, Pd e centristi anche militari. Il 10 dicembre Meloni riferisce alla Camera.\n\n*Sinistra:* Per il manifesto il centrosinistra tratta di notte su armi a Kiev e tasse per trovare un compromesso e presentarsi unito; il M5s si oppone alle armi.\n\n*Destra:* Per il Giornale il campo largo «non sa che fare» sull'Ucraina: c'è distanza tra appelli all'unità e realtà, con il rischio di cinque risoluzioni diverse.",
+      "notizia": "Il centrosinistra è diviso sugli aiuti a Kiev: M5s e Avs vorrebbero solo aiuti umanitari, Pd e centristi anche militari. Il 10 dicembre Meloni riferisce alla Camera.",
+      "lettura_sinistra": "Per il manifesto il centrosinistra tratta di notte su armi a Kiev e tasse per trovare un compromesso e presentarsi unito; il M5s si oppone alle armi.",
+      "lettura_destra": "Per il Giornale il campo largo «non sa che fare» sull'Ucraina: c'è distanza tra appelli all'unità e realtà, con il rischio di cinque risoluzioni diverse.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/politica/ucraina-il-campo-largo-non-sa-che-fare-e-ora-anche-la-sinistra-chiede-chiarezza/",
+          "verificata": true
+        },
+        {
+          "testata": "il manifesto",
+          "url": "https://ilmanifesto.it/centrosinistra-trattativa-nelle-notte-su-armi-e-tasse",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Scelte non ovvie: la rossa è stata riformulata sulla divisione del centrosinistra sull'Ucraina (Giornale, 9 dicembre, pagina aperta); lo scontro Conte-Bonelli su patrimoniale era del 15 novembre e non è stato usato. Punti deboli: nella verde la lettura di sinistra viene da titoli/sommari delle home di manifesto e Domani (non aperti) e non c'è una fonte di testata di sinistra aperta; nella rossa la pagina del manifesto è stata aperta dal desk ma il Giornale e il manifesto non sono sullo stesso episodio (vertice notturno vs. articolo del Giornale), e mancano dichiarazioni di esponenti della destra. Da verificare prima della pubblicazione.",
+  "model": "claude-haiku-5-5, claude-sonnet-5-5",
+  "costUsd": 0.9648984999999998,
+  "ms": 189829,
+  "scartate": []
+}

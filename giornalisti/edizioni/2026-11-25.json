@@ -1,0 +1,50 @@
+{
+  "data": "2026-11-25",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Dazi Usa",
+      "titolo": "Il Fatto: nuovi dazi Usa per recuperare gettito dopo la Corte suprema",
+      "testo": "Per il Fatto, Washington prepara dazi su 14 partner con la Sezione 301, per presunta sovraccapacità industriale. Il giornale la legge come mossa per recuperare gettito dopo la sentenza della Corte suprema, con il rischio di costi sui consumatori. Per l'Ue il tetto resterebbe al 15%.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/11/25/dazi-trump-cina-ue-tariffe-notizie/8583446/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Dazi Usa",
+      "titolo": "Gli Usa propongono nuovi dazi a Cina, Ue e altri 12 Paesi",
+      "testo": "Tariffe proposte contro i Paesi accusati di sovrapproduzione: 20% per Cina e Vietnam, 18% Thailandia, 17% India, 15% per Ue, Svizzera, Corea del Sud e Giappone. Prima serve una consultazione pubblica. La Commissione Ue respinge l'accusa. Francoforte -1,6%, Parigi -0,75%, Londra -0,38%.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/25/usa-propongono-nuovi-dazi-per-cina-ue-e-altri-12-paesi_7b5dc39c-cbf2-4816-91bd-81f56b44833b.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Dazi Usa",
+      "titolo": "La Verità: nuova offensiva di Trump sui dazi dopo la Corte suprema",
+      "testo": "Secondo La Verità, Trump torna all'attacco con nuovi dazi su 14 economie, dopo la sentenza della Corte suprema. L'Ue è al 15%, con il rischio di salire al 20%. Bruxelles resta prudente, Pechino respinge le accuse e Piazza Affari cala.",
+      "fonti": [
+        {
+          "testata": "La Verità",
+          "url": "https://www.laverita.info/mondo/nuovi-dazi-trump-europa-cina",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Tema comune: dazi Usa (Sezione 301). Repubblica non raggiungibile, manifesto senza articoli sul tema. Slide destra basata sulla sola pagina aperta de La Verità; Il Tempo, Il Giornale e Libero visti solo in home. Corriere, Stampa e Rainews bloccati, Sole 24 Ore in sciopero: centro solo ANSA. Scartato il caso De Gennaro (tema delicato, suicidio).",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.5404184,
+  "ms": 129823,
+  "scartate": []
+}

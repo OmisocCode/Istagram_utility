@@ -1,0 +1,55 @@
+{
+  "data": "2026-11-27",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Raid in Libia",
+      "titolo": "Per il Fatto, Zelensky chiama Meloni dopo il raid a Bengasi",
+      "testo": "Dopo il raid ucraino contro una nave russa al largo di Bengasi, Tajani dice in Senato che l'Italia non era stata avvertita. Il Fatto Quotidiano parla di caso diplomatico e di versione cambiata da Zelensky, che poi telefona a Meloni. Crosetto: dichiarazione falsa.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/11/27/raid-ucraina-libia-zelensky-scuse-meloni-notizie/8586065/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Attacco in Kuwait",
+      "titolo": "Kuwait, droni uccidono due tecnici italiani di Rheinmetall",
+      "testo": "Antonio Saccoccio (65 anni) ed Emanuele Lo Russo (36) lavoravano ai radar antidrone Skyguard. Altri due feriti. Per ANSA, il Kuwait indica l'Iran; Teheran respinge. Crosetto: militari italiani spostati in zone più sicure.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/26/due-tecnici-italiani-della-rheinmetall-morti-in-un-attacco-in-kuwait_060489c8-4e35-4f04-9c6a-ade4a80acda4.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Raid in Libia",
+      "titolo": "Il Tempo: Zelensky chiama Meloni e fa marcia indietro sul raid",
+      "testo": "Il Tempo racconta la «marcia indietro» di Zelensky: dopo il raid in Libia, presentato come concordato con i partner, telefona a Meloni e ammette il mancato coordinamento. Tajani e Crosetto avevano smentito. Meloni: il sostegno a Kiev non cambia.",
+      "fonti": [
+        {
+          "testata": "Il Tempo",
+          "url": "https://www.iltempo.it/news/esteri/ucraina-zelensky-chiama-meloni-e-fa-marcia-indietro-nessun-avviso-sul-raid/",
+          "verificata": true
+        },
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/diretta/guerra/ucraina-zelensky-attacca-gli-usa-pensano-al-medio-oriente-ci-mancano-i-missili-ancora-raid-russo-su-zaporizhzhia-in-fiamme-una-fabbrica/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.3983132,
+  "ms": 67938,
+  "scartate": []
+}

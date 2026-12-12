@@ -1,0 +1,22 @@
+{
+  "_nota": "Le testate che i giornalisti possono leggere, divise per area. Il server consente WebFetch SOLO su questi domini e scarta le fonti fuori elenco. Per aggiungere una testata: nome + dominio (senza www).",
+  "sinistra": [
+    { "nome": "la Repubblica", "dominio": "repubblica.it" },
+    { "nome": "Il Fatto Quotidiano", "dominio": "ilfattoquotidiano.it" },
+    { "nome": "il manifesto", "dominio": "ilmanifesto.it" },
+    { "nome": "Domani", "dominio": "editorialedomani.it" }
+  ],
+  "centro": [
+    { "nome": "Corriere della Sera", "dominio": "corriere.it" },
+    { "nome": "ANSA", "dominio": "ansa.it" },
+    { "nome": "Il Sole 24 Ore", "dominio": "ilsole24ore.com" },
+    { "nome": "La Stampa", "dominio": "lastampa.it" },
+    { "nome": "Rainews", "dominio": "rainews.it" }
+  ],
+  "destra": [
+    { "nome": "il Giornale", "dominio": "ilgiornale.it" },
+    { "nome": "Libero", "dominio": "liberoquotidiano.it" },
+    { "nome": "La Verità", "dominio": "laverita.info" },
+    { "nome": "Il Tempo", "dominio": "iltempo.it" }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "data": "2026-11-23",
+  "stessa_notizia": true,
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Navi russe a Bengasi",
+      "titolo": "Il Fatto: Kiev rivendica Bengasi, Tripoli condanna, Mosca \"prende atto\"",
+      "testo": "Il Fatto apre con la rivendicazione di Zelensky e le reazioni di Tripoli, Onu e Cremlino, che parla di \"terrorismo\". Riporta Salvini contrario ad aiuti a Kiev per colpire navi vicino all'Italia. Domani parla di rivendicazione, non di fatto accertato, e segnala il rischio di escalation.",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/11/23/navi-russe-libia-zelensky-notizie/8580675/",
+          "verificata": true
+        },
+        {
+          "testata": "Domani",
+          "url": "https://www.editorialedomani.it/politica/mondo/ucraina-15-morti-nei-raid-russi-sulla-regione-di-kiev-nave-russa-colpita-in-libia-qpm9xb0j",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Navi russe a Bengasi",
+      "titolo": "Zelensky rivendica l'attacco con droni a navi russe al largo della Libia",
+      "testo": "Zelensky parla di sette droni navali contro la corvetta Merkury, che dice affondata, e il cargo Angara a Bengasi. Fonti libiche contano sei droni. Il Cremlino \"prende atto\". L'est libico ricorre all'Onu. Tajani teme una guerra nel Mediterraneo; Kiev chiede alla Nato difesa aerea.",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/23/zelensky-rivendica-gli-attacchi-alle-navi-russe-in-libia-operazione-esemplare_819461b5-d139-49ae-9b7d-9d179e6481b3.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Navi russe a Bengasi",
+      "titolo": "Il Giornale: raid a Bengasi, Tajani e Salvini frenano sulla guerra in Libia",
+      "testo": "Il Giornale mette al centro la preoccupazione del governo. Tajani chiede di evitare una guerra nel Mediterraneo; per Salvini non si porta la guerra \"alle porte dell'Italia\". La rivendicazione di Zelensky è un dato secondario. Dà rilievo alla replica di Zakharova a Meloni.",
+      "fonti": [
+        {
+          "testata": "il Giornale",
+          "url": "https://www.ilgiornale.it/diretta/guerra/ucraina-tajani-dopo-il-raid-a-bengasi-evitare-una-guerra-nel-mediterraneo-zelensky-operazione-esemplare/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "Tema comune: raid ucraino a Bengasi. Destra: solo il Giornale ha un articolo aperto sul tema (Libero, La Verità e Il Tempo non hanno copertura verificata). Corriere, Sole, Stampa e Rainews non erano accessibili: centro solo ANSA. Scartato il caso De Gennaro (tema di suicidio, fonti di sinistra non aperte). Salvini e Tajani sono riportati da live blog; luogo dell'attacco (\"porto\" o \"al largo\") non univoco nelle fonti.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.5547126,
+  "ms": 115111,
+  "scartate": []
+}

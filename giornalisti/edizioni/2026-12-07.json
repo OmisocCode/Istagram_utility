@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-07",
+  "slides": [
+    {
+      "area": "sinistra",
+      "tema": "Stellantis Mirafiori",
+      "titolo": "Mirafiori a un solo turno da gennaio, 330 interinali a casa",
+      "testo": "Stellantis porta Mirafiori a un solo turno da gennaio e lascia a casa 330 interinali. I sindacati parlano di uno schiaffo prima di Natale.\n\n*Sinistra:* Per il Fatto Quotidiano le opposizioni chiedono al governo di chiarire: il caso è letto come questione di politica industriale.",
+      "notizia": "Stellantis porta Mirafiori a un solo turno da gennaio e lascia a casa 330 interinali. I sindacati parlano di uno schiaffo prima di Natale.",
+      "lettura_sinistra": "Per il Fatto Quotidiano le opposizioni chiedono al governo di chiarire: il caso è letto come questione di politica industriale.",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/07/stellantis-mirafiori-turno-interinali-notizie/8595240/",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "centro",
+      "tema": "Borse e spread",
+      "titolo": "Borse europee in calo, spread Btp-Bund a 99,4",
+      "testo": "Le Borse europee hanno chiuso in ribasso il 7 dicembre dopo una seduta volatile, con perdite su tecnologia e industria. Lo spread Btp-Bund si è fermato a 99,4 punti.",
+      "notizia": "Le Borse europee hanno chiuso in ribasso il 7 dicembre dopo una seduta volatile, con perdite su tecnologia e industria. Lo spread Btp-Bund si è fermato a 99,4 punti.",
+      "lettura_sinistra": "",
+      "lettura_destra": "",
+      "fonti": [
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-europa-volatile-in-chiusura-arretra-con-tecnologici-e-industria_cd6cf4c6-fba4-4039-842a-e06bf787d871.html",
+          "verificata": true
+        },
+        {
+          "testata": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/lo-spread-btp-bund-a-994-punti_6a0ba9d9-07e5-4283-be9c-fa84db19d00f.html",
+          "verificata": true
+        }
+      ]
+    },
+    {
+      "area": "destra",
+      "tema": "Atreju",
+      "titolo": "Atreju: Meloni chiude, Le Pen a Roma, Fiorello risponde",
+      "testo": "Alla festa di FdI Meloni ha annunciato più centri di trattenimento per migranti. Le Pen è intervenuta e ha incontrato Salvini. Fiorello ha replicato alle critiche.\n\n*Sinistra:* Conte (M5S) elenca salari in calo, sanità definanziata e riarmo; per il Fatto è uno «show» contro le opposizioni.\n\n*Destra:* Libero scrive che Fiorello «disintegra la sinistra»; per Il Tempo è una lezione sulla libertà di pensiero «a intermittenza».",
+      "notizia": "Alla festa di FdI Meloni ha annunciato più centri di trattenimento per migranti. Le Pen è intervenuta e ha incontrato Salvini. Fiorello ha replicato alle critiche.",
+      "lettura_sinistra": "Conte (M5S) elenca salari in calo, sanità definanziata e riarmo; per il Fatto è uno «show» contro le opposizioni.",
+      "lettura_destra": "Libero scrive che Fiorello «disintegra la sinistra»; per Il Tempo è una lezione sulla libertà di pensiero «a intermittenza».",
+      "fonti": [
+        {
+          "testata": "Libero",
+          "url": "https://www.liberoquotidiano.it/news/personaggi/atreju-fiorello-disintegra-la-sinistra-mi-insultate-siete-piu-fascisti-dei-fascisti/",
+          "verificata": true
+        },
+        {
+          "testata": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/06/meloni-campo-largo-opposizioni-attacco-notizie/8594344/",
+          "verificata": true
+        }
+      ]
+    }
+  ],
+  "nota": "sinistra: manca la lettura della destra · Lettura della destra mancante sulla verde (Mirafiori): desk-destra non ha trovato dichiarazioni né commenti recenti. Il cambio di notizia concesso dalla procedura è già stato usato (Hormuz, fatto del 5-6 dicembre senza lettura di destra oltre la cronaca). La verde ha una sola fonte, tratta dalla home del Fatto e non aperta. Rossa: il discorso di Meloni è del 6 dicembre, Fiorello e Le Pen del 7; la lettura di Il Tempo viene dalla home. Dati su Borse e spread da verificare sugli articoli (desk-centro ha letto solo titoli e sommari). Repubblica, Corriere, La Stampa e Rainews non erano accessibili.",
+  "model": "claude-sonnet-5-5, claude-haiku-5-5",
+  "costUsd": 0.9317135,
+  "ms": 149974,
+  "scartate": []
+}

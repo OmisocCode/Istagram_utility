@@ -1,0 +1,194 @@
+[
+  {
+    "id": "alekhine",
+    "nome": "Alexander Alekhine",
+    "info": "Campione del mondo 1927–1946",
+    "bianco": "alekhine-bianco.png",
+    "nero": "alekhine-nero.png",
+    "updatedAt": 1794784144501
+  },
+  {
+    "id": "khalifman",
+    "nome": "Alexander Khalifman",
+    "info": "Campione del mondo FIDE 1999–2000",
+    "bianco": "khalifman-bianco.png",
+    "nero": "khalifman-nero.png",
+    "updatedAt": 1794784144649
+  },
+  {
+    "id": "karpov",
+    "nome": "Anatoly Karpov",
+    "info": "Campione del mondo 1975–1985",
+    "bianco": "karpov-bianco.png",
+    "nero": "karpov-nero.png",
+    "updatedAt": 1794784144586
+  },
+  {
+    "id": "fischer",
+    "nome": "Bobby Fischer",
+    "info": "Campione del mondo 1972–1975",
+    "bianco": "fischer-bianco.png",
+    "nero": "fischer-nero.png",
+    "updatedAt": 1794784144574
+  },
+  {
+    "id": "spassky",
+    "nome": "Boris Spassky",
+    "info": "Campione del mondo 1969–1972",
+    "bianco": "spassky-bianco.png",
+    "nero": "spassky-nero.png",
+    "updatedAt": 1794784144563
+  },
+  {
+    "id": "ding-liren",
+    "nome": "Ding Liren",
+    "info": "Campione del mondo 2023–2024",
+    "bianco": "ding-liren-bianco.png",
+    "nero": "ding-liren-nero.png",
+    "updatedAt": 1794784144636
+  },
+  {
+    "id": "lasker",
+    "nome": "Emanuel Lasker",
+    "info": "Campione del mondo 1894–1921",
+    "bianco": "lasker-bianco.png",
+    "nero": "lasker-nero.png",
+    "updatedAt": 1794784144477
+  },
+  {
+    "id": "kasparov",
+    "nome": "Garry Kasparov",
+    "info": "Campione del mondo 1985–2000",
+    "bianco": "kasparov-bianco.png",
+    "nero": "kasparov-nero.png",
+    "updatedAt": 1794784144598
+  },
+  {
+    "id": "gukesh",
+    "nome": "Gukesh D",
+    "info": "Campione del mondo dal 2024",
+    "bianco": "gukesh-bianco.png",
+    "nero": "gukesh-nero.png",
+    "updatedAt": 1794784144636
+  },
+  {
+    "id": "nepomniachtchi",
+    "nome": "Ian Nepomniachtchi",
+    "info": "",
+    "bianco": "nepomniachtchi-bianco.png",
+    "nero": "nepomniachtchi-nero.png",
+    "updatedAt": 1794770559967
+  },
+  {
+    "id": "sindarov",
+    "nome": "Javokhir Sindarov",
+    "info": "",
+    "bianco": "sindarov-bianco.png",
+    "nero": "sindarov-nero.png",
+    "updatedAt": 1794770559978
+  },
+  {
+    "id": "capablanca",
+    "nome": "José Raúl Capablanca",
+    "info": "Campione del mondo 1921–1927",
+    "bianco": "capablanca-bianco.png",
+    "nero": "capablanca-nero.png",
+    "updatedAt": 1794784144488
+  },
+  {
+    "id": "carlsen",
+    "nome": "Magnus Carlsen",
+    "info": "Campione del mondo 2013–2023",
+    "bianco": "carlsen-bianco.png",
+    "nero": "carlsen-nero.png",
+    "updatedAt": 1794784144624
+  },
+  {
+    "id": "euwe",
+    "nome": "Max Euwe",
+    "info": "Campione del mondo 1935–1937",
+    "bianco": "euwe-bianco.png",
+    "nero": "euwe-nero.png",
+    "updatedAt": 1794784144514
+  },
+  {
+    "id": "botvinnik",
+    "nome": "Mikhail Botvinnik",
+    "info": "Campione del mondo 1948–1963",
+    "bianco": "botvinnik-bianco.png",
+    "nero": "botvinnik-nero.png",
+    "updatedAt": 1794784144526
+  },
+  {
+    "id": "tal",
+    "nome": "Mikhail Tal",
+    "info": "Campione del mondo 1960–1961",
+    "bianco": "tal-bianco.png",
+    "nero": "tal-nero.png",
+    "updatedAt": 1794784144537
+  },
+  {
+    "id": "ponomariov",
+    "nome": "Ruslan Ponomariov",
+    "info": "Campione del mondo FIDE 2002–2004",
+    "bianco": "ponomariov-bianco.png",
+    "nero": "ponomariov-nero.png",
+    "updatedAt": 1794784144659
+  },
+  {
+    "id": "kasimdzhanov",
+    "nome": "Rustam Kasimdzhanov",
+    "info": "Campione del mondo FIDE 2004–2005",
+    "bianco": "kasimdzhanov-bianco.png",
+    "nero": "kasimdzhanov-nero.png",
+    "updatedAt": 1794784144674
+  },
+  {
+    "id": "petrosian",
+    "nome": "Tigran Petrosian",
+    "info": "Campione del mondo 1963–1969",
+    "bianco": "petrosian-bianco.png",
+    "nero": "petrosian-nero.png",
+    "updatedAt": 1794784144551
+  },
+  {
+    "id": "smyslov",
+    "nome": "Vasily Smyslov",
+    "info": "Campione del mondo 1957–1958",
+    "bianco": null,
+    "nero": null,
+    "updatedAt": 1794784144526
+  },
+  {
+    "id": "topalov",
+    "nome": "Veselin Topalov",
+    "info": "Campione del mondo FIDE 2005–2006",
+    "bianco": "topalov-bianco.png",
+    "nero": "topalov-nero.png",
+    "updatedAt": 1794784144689
+  },
+  {
+    "id": "anand",
+    "nome": "Viswanathan Anand",
+    "info": "Campione del mondo 2007–2013",
+    "bianco": "anand-bianco.png",
+    "nero": "anand-nero.png",
+    "updatedAt": 1794784144624
+  },
+  {
+    "id": "kramnik",
+    "nome": "Vladimir Kramnik",
+    "info": "Campione del mondo 2000–2007",
+    "bianco": "kramnik-bianco.png",
+    "nero": "kramnik-nero.png",
+    "updatedAt": 1794784144610
+  },
+  {
+    "id": "steinitz",
+    "nome": "Wilhelm Steinitz",
+    "info": "Campione del mondo 1886–1894",
+    "bianco": "steinitz-bianco.png",
+    "nero": "steinitz-nero.png",
+    "updatedAt": 1794784144463
+  }
+]
